@@ -1,0 +1,47 @@
+Enzo - End User License
+Copyright (c) 2026 SummerSky000. All rights reserved.
+
+1. Use. You may download Enzo from its official release page and use it, free of charge, for your own
+   personal, non-commercial purposes.
+
+2. Restrictions. You may not:
+   a. redistribute, share, upload, sell, rent or sublicense Enzo or any part of it (send others to the
+      official release page instead);
+   b. modify Enzo, or decompile, disassemble or otherwise reverse engineer it, except to the extent the
+      law applicable to you expressly permits this despite this restriction;
+   c. remove or change this license or the notices that come with Enzo.
+
+3. Your API key and accounts. Enzo uses Google's Gemini API with an API key you provide yourself. You are
+   responsible for that key, for your use of the Gemini API and for any usage limits or charges on your
+   account, under Google's terms. Enzo keeps the key only on your computer.
+
+4. Third-party components. Enzo includes third-party software, each under its own license; see
+   THIRD-PARTY-NOTICES.txt in the program folder. Those licenses apply to those components, and nothing
+   here limits the rights they give you.
+
+5. No affiliation. Enzo is an unofficial fan project, not affiliated with, endorsed by or sponsored by the
+   Formula One group of companies, Electronic Arts, Codemasters or Google. All trademarks belong to their
+   respective owners.
+
+6. No warranty. Enzo is provided "as is", without warranty of any kind, express or implied, including
+   fitness for a particular purpose. Its radio calls and strategy advice may be wrong.
+
+7. Limitation of liability. To the extent permitted by law, the author is not liable for any damages or
+   losses arising from the use of, or inability to use, Enzo.
+
+8. Termination. This license ends automatically if you break its terms; you must then delete Enzo.
+
+---
+
+Enzo - 최종 사용자 라이선스 (참고용 한국어 요약; 영어 원문이 우선합니다)
+
+1. 이용: 공식 릴리스 페이지에서 받아 개인적·비상업적 목적으로 무료로 사용할 수 있습니다.
+2. 제한: 재배포·공유·업로드·판매·대여, 수정, 디컴파일·역분석(법이 명시적으로 허용하는 범위 제외),
+   라이선스와 고지의 삭제·변경은 할 수 없습니다. 다른 사람에게는 공식 릴리스 페이지를 알려 주세요.
+3. API 키: Gemini API 키는 사용자가 직접 마련하며, 그 키와 사용량·요금은 사용자 본인 책임입니다.
+   Enzo는 키를 사용자 PC에만 저장합니다.
+4. 제3자 구성 요소: 각자의 라이선스를 따르며, 프로그램 폴더의 THIRD-PARTY-NOTICES.txt에 있습니다.
+5. 비공식: Formula 1, EA, Codemasters, Google과 관계없는 팬 프로젝트입니다. 상표는 각 소유자의 것입니다.
+6. 보증 없음: 있는 그대로 제공되며, 무전과 전략 조언이 틀릴 수 있습니다.
+7. 책임 제한: 법이 허용하는 범위에서 사용으로 인한 손해에 책임지지 않습니다.
+8. 종료: 조건을 어기면 라이선스는 자동으로 끝나며, Enzo를 삭제해야 합니다.
