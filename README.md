@@ -32,6 +32,12 @@ Enzo는 게임의 UDP 텔레메트리를 읽고, 실제 F1 레이스 엔지니�
 - **업데이트:** 새 zip을 받아 프로그램 폴더만 바꾸면 됩니다. 내 파일은 그대로 남습니다.
 - **삭제:** 프로그램 폴더와 `%LOCALAPPDATA%\Enzo`를 지우면 끝입니다.
 
+## F1 서체 (선택)
+컨트롤 룸은 기본으로 Windows의 Bahnschrift 서체로 보입니다. F1 중계 화면과 같은 서체로 보고 싶다면 직접 받아 넣을 수 있습니다. 서체는 Enzo에 들어 있지 않으며, 권리는 소유자에게 있습니다.
+1. [이 페이지](https://imjustcreative.com/download-f1-fonts-formula-1-fonts/2025/05/16)에서 F1 Regular, F1 Torque, F1 Turbo를 받습니다.
+2. 서체 파일 3개(.otf 또는 .ttf)를 `%LOCALAPPDATA%\Enzo\fonts` 폴더에 넣습니다. 파일 이름은 받은 그대로 두면 됩니다.
+3. 브라우저에서 컨트롤 룸을 새로 고칩니다.
+
 ## 문제 신고
 [Issues](../../issues)에 남겨 주세요. Enzo 버전, 게임 버전, 텔레메트리 형식, 무슨 일이 있었는지를 적어 주시면 됩니다.
 **API 키는 절대 올리지 마세요.** `%LOCALAPPDATA%\Enzo\.env` 파일도 올리면 안 됩니다.
@@ -71,6 +77,12 @@ Enzo reads the game's UDP telemetry and talks to you on the radio like a real F1
 - Settings, the API key, recordings and race notes are kept in `%LOCALAPPDATA%\Enzo`.
 - **Update:** download the new zip and replace only the program folder; your files stay.
 - **Uninstall:** delete the program folder and `%LOCALAPPDATA%\Enzo`.
+
+## F1 fonts (optional)
+The control room uses Windows' Bahnschrift font. To see it in the F1 broadcast type, add the fonts yourself; they are not part of Enzo, and their rights belong to their owners.
+1. Download F1 Regular, F1 Torque and F1 Turbo from [this page](https://imjustcreative.com/download-f1-fonts-formula-1-fonts/2025/05/16).
+2. Put the three font files (.otf or .ttf) into `%LOCALAPPDATA%\Enzo\fonts`, keeping the names they came with.
+3. Reload the control room in your browser.
 
 ## Reporting a problem
 Open an [issue](../../issues) with your Enzo version, game version, telemetry format and what happened.
