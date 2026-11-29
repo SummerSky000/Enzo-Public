@@ -42,6 +42,8 @@ Set the UDP TELEMETRY items like this:
 
 For the 2026 Season Pack, set **UDP Format to 2026**. Enzo still works on 2025, but the 2026 cars' new data (active aero, Overtake Mode) does not come through.
 
+> The 2026 Season Pack should work in theory, but it is untested: I don't own the DLC. Please report anything odd in [Issues](../../issues).
+
 ![UDP format 2026](guide/game-telemetry-2026.jpg)
 
 Your Telemetry and Show player names can be set either way.

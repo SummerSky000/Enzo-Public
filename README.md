@@ -14,7 +14,7 @@ Enzo는 게임의 UDP 텔레메트리를 읽고, 실제 F1 레이스 엔지니�
 - **24개 트랙 코너 지도:** F1 25의 모든 트랙을 공식 코너 번호로 말합니다("Turn 4에서 록업").
 - **컨트롤 룸:** 브라우저 화면에서 레이스 플랜(Plan A/B/C), 라이브 타이밍, 전략, 레이스 분석, 챔피언십, 트랙 데이터, 설정을 다룹니다. 화면은 처음에 영어로 나오며, **Settings → UI language**에서 한국어로 바꿀 수 있습니다.
 - **녹화와 재생:** 레이스를 녹화하고, 게임 없이 다시 재생해 볼 수 있습니다.
-- **2026 Season Pack** 지원(텔레메트리 형식 2026).
+- **2026 Season Pack** 지원(텔레메트리 형식 2026). 이론상으로는 작동해야 하지만, 개발자가 DLC를 갖고 있지 않아 실제로 시험해 보지는 못했습니다. 문제가 있으면 [Issues](../../issues)로 알려 주세요.
 
 ## 필요한 것
 - Windows 10/11 64비트
@@ -65,7 +65,7 @@ Enzo reads the game's UDP telemetry and talks to you on the radio like a real F1
 - **Corner maps of all 24 F1 25 tracks**: corners called by their official numbers ("locking into Turn 4").
 - **Control room** in your browser: race plans (Plan A/B/C), live timing, strategy, race analysis, championship, track data, settings. English or Korean screen (Settings → UI language).
 - **Recording and replay** of your races, no game needed to replay.
-- **2026 Season Pack** supported (telemetry format 2026).
+- **2026 Season Pack** supported (telemetry format 2026). It should work in theory, but it is untested: I don't own the DLC. Please report anything odd in [Issues](../../issues).
 
 ## Requirements
 - Windows 10/11, 64-bit

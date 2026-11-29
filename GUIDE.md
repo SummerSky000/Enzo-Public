@@ -42,6 +42,8 @@ UDP TELEMETRY 항목을 아래처럼 맞춥니다.
 
 2026 Season Pack으로 달릴 때는 **UDP Format을 2026**으로 바꿉니다. 2025로 두어도 동작하지만, 액티브 에어로나 Overtake Mode 같은 2026 차량의 새 데이터는 들어오지 않습니다.
 
+> 2026 Season Pack은 이론상으로는 작동해야 하지만, 개발자가 DLC를 갖고 있지 않아 실제로 시험해 보지는 못했습니다. 문제가 있으면 [Issues](../../issues)로 알려 주세요.
+
 ![UDP 형식 2026](guide/game-telemetry-2026.jpg)
 
 Your Telemetry와 Show player names는 어떻게 두어도 됩니다.
