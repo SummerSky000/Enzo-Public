@@ -243,6 +243,9 @@ Corner maps per track. Enzo uses them to name corners ("lock-up into Turn 4").
 - **Voice:** the voice, volume, team radio effect and speaking style (written in English). The flag buttons set English Enzo's and Korean Enzo's voices apart.
   - **Accent (English):** **Italian** or **British**. A button fills in that accent's style. With British, the first race records Enzo's fixed calls once more.
 - **F1 fonts:** which font the page uses. **Open the fonts folder** opens it; put in the files from **Where to get them** and reload the page.
+  - Put the font files (.otf or .ttf) straight into `%LOCALAPPDATA%\Enzo\fonts` as below - not in a subfolder - keeping the names they came with. Files starting with `._` or a README that came with them can stay.
+
+  ![The F1 font files in the fonts folder](guide/fonts-folder-en.png)
 - **Radio pace:** quick settings (Quiet / Normal / Chatty) or the gaps in seconds. Urgent calls and pit/strategy calls always go out at once.
 - **Calls to receive:** switch kinds of calls on or off: lap summary, position changes, DRS range, other drivers' news and more.
 - **Save** applies from the next race. **Defaults** puts everything back.
