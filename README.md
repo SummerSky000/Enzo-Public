@@ -16,7 +16,7 @@ Enzo는 게임의 UDP 텔레메트리를 읽고, 실제 F1 레이스 엔지니�
 ## 필요한 것
 - Windows 10/11 64비트
 - F1 25 (PC)
-- **본인의 Gemini API 키**: [Google AI Studio](https://aistudio.google.com/apikey)에서 직접 만듭니다. 사용량과 요금은 본인 계정 기준입니다.
+- **본인의 Gemini API 키**: [Google AI Studio](https://aistudio.google.com/apikey)에서 직접 만듭니다. 만드는 방법은 [영상 가이드](https://www.youtube.com/watch?v=JdKcFCLotZY)(Google Cloud, 영어)를 보세요. 사용량과 요금은 본인 계정 기준입니다.
 - 마이크(Enzo에게 말을 걸 때)
 
 ## 설치와 실행
@@ -64,7 +64,7 @@ Enzo reads the game's UDP telemetry and talks to you on the radio like a real F1
 ## Requirements
 - Windows 10/11, 64-bit
 - F1 25 (PC)
-- **Your own Gemini API key** from [Google AI Studio](https://aistudio.google.com/apikey). Usage and any charges are on your own account.
+- **Your own Gemini API key** from [Google AI Studio](https://aistudio.google.com/apikey); see [this video guide](https://www.youtube.com/watch?v=JdKcFCLotZY) (Google Cloud) for how. Usage and any charges are on your own account.
 - A microphone, to talk to Enzo
 
 ## Install and run

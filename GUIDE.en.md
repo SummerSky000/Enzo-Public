@@ -70,6 +70,8 @@ Near the end of the list, under **UDP CUSTOM ACTIONS**, assign a button to **UDP
 
 1. Run `Enzo.exe`. A console window opens and the control room opens in your browser (http://127.0.0.1:8765).
 2. On the first start the console asks for your **Gemini API key**. Make one at [Google AI Studio](https://aistudio.google.com/apikey), paste it and press Enter. The key is kept only on this PC, in `%LOCALAPPDATA%\Enzo\.env`.
+   - How to make a key: [video guide](https://www.youtube.com/watch?v=JdKcFCLotZY) (Google Cloud)
+   - To change the key, delete `%LOCALAPPDATA%\Enzo\.env` and start Enzo again: it asks once more.
 3. Press ▶ at the top right of the control room and start a session in the game: Enzo comes on the radio.
 
 > To quit, press ✕ at the top right or close the console window.

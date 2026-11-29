@@ -70,6 +70,8 @@ Enzo에게 말을 걸 버튼을 하나 정합니다. **Settings → Controls, Vi
 
 1. `Enzo.exe`를 실행합니다. 콘솔 창이 뜨고, 브라우저에 컨트롤 룸(http://127.0.0.1:8765)이 열립니다.
 2. 처음 실행할 때 콘솔 창이 **Gemini API 키**를 묻습니다. [Google AI Studio](https://aistudio.google.com/apikey)에서 만든 키를 붙여 넣고 Enter를 누릅니다. 키는 이 PC의 `%LOCALAPPDATA%\Enzo\.env`에만 저장됩니다.
+   - 키를 만드는 방법: [영상 가이드](https://www.youtube.com/watch?v=JdKcFCLotZY) (Google Cloud, 영어)
+   - 키를 바꾸려면 `%LOCALAPPDATA%\Enzo\.env` 파일을 지우고 Enzo를 다시 실행하면 다시 묻습니다.
 3. 컨트롤 룸 오른쪽 위의 ▶ 버튼을 누르고 게임에서 세션을 시작하면 Enzo가 무전을 시작합니다.
 
 > 종료할 때는 오른쪽 위의 ✕ 버튼을 누르거나 콘솔 창을 닫습니다.
