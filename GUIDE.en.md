@@ -72,7 +72,8 @@ Near the end of the list, under **UDP CUSTOM ACTIONS**, assign a button to **UDP
 2. On the first start the console asks for your **Gemini API key**. Make one at [Google AI Studio](https://aistudio.google.com/apikey), paste it and press Enter. The key is kept only on this PC, in `%LOCALAPPDATA%\Enzo\.env`.
    - How to make a key: [video guide](https://www.youtube.com/watch?v=JdKcFCLotZY) (Google Cloud)
    - To change the key, delete `%LOCALAPPDATA%\Enzo\.env` and start Enzo again: it asks once more.
-3. Press ▶ at the top right of the control room and start a session in the game: Enzo comes on the radio.
+3. The control room starts in English. To see it in Korean, set **UI language** at the top of the **Settings** tab to **한국어** and press **Save**.
+4. Press ▶ at the top right of the control room and start a session in the game: Enzo comes on the radio.
 
 > To quit, press ✕ at the top right or close the console window.
 
@@ -190,6 +191,9 @@ A finished race or a recording, in detail.
 - **Positions / lap times:** charts per driver; pick drivers in the legend.
 - **Tyre stints:** every car's tyres and pit laps
 - **Our laps:** time, sectors, position, tyre, wear and fuel per lap
+- **Time lost by corner:** for each corner, how much quicker or slower you are than another car (seconds), how many metres earlier or later you brake, minimum and exit speed (yours / theirs), and why (late braking, early braking, corner speed, exit).
+  - **Compare with:** the car with the best race pace at first; or another driver, your best corners (your quickest lap through each corner), or the track reference (the field's median in the race the corner map was made from).
+  - The medians of the clean laps are compared (lap 2 on, without pit, safety car or invalid laps).
 - **Final result, lock-ups and wheelspin by corner, our events, Enzo's radio and talk**
 
 ---
@@ -230,13 +234,15 @@ Corner maps per track. Enzo uses them to name corners ("lock-up into Turn 4").
 
 ![Settings](guide/settings-en.png)
 
-- **UI language:** the control room's language (한국어/English), apart from the language Enzo speaks.
+- **UI language:** the control room's language (English at first, or 한국어), apart from the language Enzo speaks.
 - **Talk**
-  - **Language:** the language Enzo speaks: English (default) with an Italian accent, or Korean.
+  - **Language:** the language Enzo speaks: English (default) with an Italian or a British accent, or Korean.
   - **Radio button mode:** Toggle (press to open, press again to send; closes by itself after 20 s) or Hold (talk while held)
   - **Number check on answers:** a wrong number in Enzo's answer is cut and corrected at once (quick), or answers are checked before they play (slower).
   - **Talk with Enzo:** off, the radio button does nothing and Enzo only makes his own calls.
 - **Voice:** the voice, volume, team radio effect and speaking style (written in English). The flag buttons set English Enzo's and Korean Enzo's voices apart.
+  - **Accent (English):** **Italian** or **British**. A button fills in that accent's style. With British, the first race records Enzo's fixed calls once more.
+- **F1 fonts:** which font the page uses. **Open the fonts folder** opens it; put in the files from **Where to get them** and reload the page.
 - **Radio pace:** quick settings (Quiet / Normal / Chatty) or the gaps in seconds. Urgent calls and pit/strategy calls always go out at once.
 - **Calls to receive:** switch kinds of calls on or off: lap summary, position changes, DRS range, other drivers' news and more.
 - **Save** applies from the next race. **Defaults** puts everything back.
@@ -252,7 +258,9 @@ Corner maps per track. Enzo uses them to name corners ("lock-up into Turn 4").
   - "When should I box?"
   - "Plan B" / "Plan A plus 2" (change the plan)
   - "Tell me in five laps how the fuel is." (Enzo remembers and tells you)
+  - "Where am I losing time?" (he answers with corners and brake points)
 - Enzo waits for a straight before he talks, so he does not distract you in corners; urgent calls go out at once.
+- **Corner coaching:** when you chase the car ahead, defend from the car behind, or a lap suddenly drops off, Enzo says on his own which corner costs time and whether you brake too early or too late. Only every few laps; switch it off under **Calls to receive** in the Settings tab.
 
 ---
 

@@ -7,9 +7,12 @@ Enzo는 게임의 UDP 텔레메트리를 읽고, 실제 F1 레이스 엔지니�
 > 비공식 팬 프로젝트입니다. Formula 1, EA/Codemasters, Google과 아무 관계가 없습니다. 자세한 내용은 [고지](#고지--notices)를 보세요.
 
 ## 주요 기능
-- **무전:** 상황에 맞는 무전을 음성으로 전합니다. 영어(이탈리아 억양) 또는 한국어.
+- **무전:** 상황에 맞는 무전을 음성으로 전합니다. 영어(이탈리아 또는 영국 억양) 또는 한국어.
 - **대화:** 핸들 버튼으로 무전을 열고 질문하면 Enzo가 레이스 데이터를 보고 답합니다. "5랩 뒤에 알려 줘" 같은 부탁도 기억합니다.
-- **컨트롤 룸:** 브라우저 화면에서 레이스 플랜(Plan A/B/C), 라이브 타이밍, 전략, 레이스 분석, 챔피언십, 트랙 데이터, 설정을 다룹니다. 화면 언어는 한국어/영어.
+- **레이스 전략:** 목표에 맞춰 Plan A/B/C를 세우고, 무전으로 "Plan B"라고 하면 바꿉니다. 언더컷, 스톱 뒤 예상 순위, 날씨까지 봅니다.
+- **코너 분석과 코칭:** 모든 차의 주행을 코너별로 비교해, 어느 코너에서 몇 초를 잃는지와 제동 지점이 몇 m 이르거나 늦은지 보여 줍니다. 추격전이나 방어 중, 랩타임이 떨어졌을 때는 Enzo가 먼저 무전으로 알려 줍니다.
+- **24개 트랙 코너 지도:** F1 25의 모든 트랙을 공식 코너 번호로 말합니다("Turn 4에서 록업").
+- **컨트롤 룸:** 브라우저 화면에서 레이스 플랜(Plan A/B/C), 라이브 타이밍, 전략, 레이스 분석, 챔피언십, 트랙 데이터, 설정을 다룹니다. 화면은 처음에 영어로 나오며, **Settings → UI language**에서 한국어로 바꿀 수 있습니다.
 - **녹화와 재생:** 레이스를 녹화하고, 게임 없이 다시 재생해 볼 수 있습니다.
 - **2026 Season Pack** 지원(텔레메트리 형식 2026).
 
@@ -37,8 +40,8 @@ Enzo는 게임의 UDP 텔레메트리를 읽고, 실제 F1 레이스 엔지니�
 ## F1 서체 (선택)
 컨트롤 룸은 기본으로 Windows의 Bahnschrift 서체로 보입니다. F1 중계 화면과 같은 서체로 보고 싶다면 직접 받아 넣을 수 있습니다. 서체는 Enzo에 들어 있지 않으며, 권리는 소유자에게 있습니다.
 1. [이 페이지](https://imjustcreative.com/download-f1-fonts-formula-1-fonts/2025/05/16)에서 F1 Regular, F1 Torque, F1 Turbo를 받습니다.
-2. 서체 파일 3개(.otf 또는 .ttf)를 `%LOCALAPPDATA%\Enzo\fonts` 폴더에 넣습니다. 파일 이름은 받은 그대로 두면 됩니다.
-3. 브라우저에서 컨트롤 룸을 새로 고칩니다.
+2. 컨트롤 룸의 **설정** 탭에서 **서체 폴더 열기**를 누르면 서체 폴더(`%LOCALAPPDATA%\Enzo\fonts`)가 열립니다. 서체 파일 3개(.otf 또는 .ttf)를 그 폴더에 넣습니다. 파일 이름은 받은 그대로 두면 됩니다.
+3. 브라우저에서 컨트롤 룸을 새로 고칩니다. 설정 탭에 "F1 서체 사용 중"이라고 나오면 적용된 것입니다.
 
 ## 문제 신고
 [Issues](../../issues)에 남겨 주세요. Enzo 버전, 게임 버전, 텔레메트리 형식, 무슨 일이 있었는지를 적어 주시면 됩니다.
@@ -55,9 +58,12 @@ Enzo reads the game's UDP telemetry and talks to you on the radio like a real F1
 > An unofficial fan project, not affiliated with Formula 1, EA/Codemasters or Google. See [Notices](#고지--notices).
 
 ## Features
-- **Radio calls**, spoken: English with an Italian accent, or Korean.
+- **Radio calls**, spoken: English with an Italian or a British accent, or Korean.
 - **Conversation**: open the radio with a wheel button and ask; Enzo answers from the race data and remembers requests like "tell me in five laps".
-- **Control room** in your browser: race plans (Plan A/B/C), live timing, strategy, race analysis, championship, track data, settings. Korean or English screen.
+- **Race strategy**: Plan A/B/C built around your goal, switched by voice ("Plan B"), with undercuts, the expected position after the stops and the weather.
+- **Corner analysis and coaching**: every car's laps compared corner by corner - where you lose time and how many metres earlier or later you brake. Chasing, defending or when a lap drops off, Enzo tells you on the radio.
+- **Corner maps of all 24 F1 25 tracks**: corners called by their official numbers ("locking into Turn 4").
+- **Control room** in your browser: race plans (Plan A/B/C), live timing, strategy, race analysis, championship, track data, settings. English or Korean screen (Settings → UI language).
 - **Recording and replay** of your races, no game needed to replay.
 - **2026 Season Pack** supported (telemetry format 2026).
 
@@ -85,8 +91,8 @@ The game's settings screens and every tab are explained with pictures in the **[
 ## F1 fonts (optional)
 The control room uses Windows' Bahnschrift font. To see it in the F1 broadcast type, add the fonts yourself; they are not part of Enzo, and their rights belong to their owners.
 1. Download F1 Regular, F1 Torque and F1 Turbo from [this page](https://imjustcreative.com/download-f1-fonts-formula-1-fonts/2025/05/16).
-2. Put the three font files (.otf or .ttf) into `%LOCALAPPDATA%\Enzo\fonts`, keeping the names they came with.
-3. Reload the control room in your browser.
+2. In the control room's **Settings** tab, press **Open the fonts folder**: it opens `%LOCALAPPDATA%\Enzo\fonts`. Put the three font files (.otf or .ttf) there, keeping the names they came with.
+3. Reload the control room in your browser. The Settings tab says "Using the F1 fonts" once they are in.
 
 ## Reporting a problem
 Open an [issue](../../issues) with your Enzo version, game version, telemetry format and what happened.
