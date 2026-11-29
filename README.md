@@ -27,6 +27,8 @@ Enzo는 게임의 UDP 텔레메트리를 읽고, 실제 F1 레이스 엔지니�
 4. 게임의 텔레메트리 설정: UDP On, 포트 20777, 형식 2025/2026(시즌에 따라). UDP Action 1에 원하는 버튼을 할당하면 그 버튼으로 무전을 엽니다.
 5. 종료: 콘솔 창을 닫거나 Ctrl+C.
 
+게임 설정 화면과 각 탭의 사용법은 [사용 설명서](GUIDE.md)에 그림과 함께 있습니다.
+
 ## 내 파일, 업데이트, 삭제
 - 설정, API 키, 녹화, 레이스 기록은 `%LOCALAPPDATA%\Enzo`에 저장됩니다.
 - **업데이트:** 새 zip을 받아 프로그램 폴더만 바꾸면 됩니다. 내 파일은 그대로 남습니다.
@@ -72,6 +74,8 @@ Enzo reads the game's UDP telemetry and talks to you on the radio like a real F1
 3. On the first start Enzo asks for your Gemini API key in the console. It is kept only on this PC.
 4. In the game's telemetry settings: UDP On, port 20777, format 2025/2026 (by season). Assign a button to UDP Action 1 to open the radio.
 5. To quit, close the console window or press Ctrl+C.
+
+The game's settings screens and every tab are explained with pictures in the **[user guide](GUIDE.en.md)**.
 
 ## Your files, updates, uninstalling
 - Settings, the API key, recordings and race notes are kept in `%LOCALAPPDATA%\Enzo`.
