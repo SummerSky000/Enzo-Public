@@ -72,10 +72,15 @@ Near the end of the list, under **UDP CUSTOM ACTIONS**, assign a button to **UDP
 
 1. Run `Enzo.exe`. A console window opens and the control room opens in your browser (http://127.0.0.1:8765).
 2. On the first start the console asks for your **Gemini API key**. Make one at [Google AI Studio](https://aistudio.google.com/apikey), paste it and press Enter. The key is kept only on this PC, in `%LOCALAPPDATA%\Enzo\.env`.
+   - **A free key is enough.** All you need is a Google account; no payment method. The developer uses a free key too. On the free tier, Google may use what is sent to improve its services.
+   - **How to paste:** right-click **once** in the console window. Nothing shows when you paste - that is normal - so paste once and press Enter. Once saved, the console shows the key's first and last four characters.
    - How to make a key: [video guide](https://www.youtube.com/watch?v=JdKcFCLotZY) (Google Cloud)
    - To change the key, delete `%LOCALAPPDATA%\Enzo\.env` and start Enzo again: it asks once more.
 3. The control room starts in English. To see it in Korean, set **UI language** at the top of the **Settings** tab to **한국어** and press **Save**.
 4. Press ▶ at the top right of the control room and start a session in the game: Enzo comes on the radio.
+   - **Start Enzo any time before the race.** Any moment before you press **Start Race** on the grid will do - the game's main menu, the career screen, the garage: press ▶ and Enzo connects when the session begins.
+
+   ![Start Race on the grid](guide/game-start-race.jpg)
 
 > To quit, press ✕ at the top right or close the console window.
 
@@ -244,10 +249,6 @@ Corner maps per track. Enzo uses them to name corners ("lock-up into Turn 4").
   - **Talk with Enzo:** off, the radio button does nothing and Enzo only makes his own calls.
 - **Voice:** the voice, volume, team radio effect and speaking style (written in English). The flag buttons set English Enzo's and Korean Enzo's voices apart.
   - **Accent (English):** **Italian** or **British**. A button fills in that accent's style. With British, the first race records Enzo's fixed calls once more.
-- **F1 fonts:** which font the page uses. **Open the fonts folder** opens it; put in the files from **Where to get them** and reload the page.
-  - Put the font files (.otf or .ttf) straight into `%LOCALAPPDATA%\Enzo\fonts` as below - not in a subfolder - keeping the names they came with. Files starting with `._` or a README that came with them can stay.
-
-  ![The F1 font files in the fonts folder](guide/fonts-folder-en.png)
 - **Radio pace:** quick settings (Quiet / Normal / Chatty) or the gaps in seconds. Urgent calls and pit/strategy calls always go out at once.
 - **Calls to receive:** switch kinds of calls on or off: lap summary, position changes, DRS range, other drivers' news and more.
 - **Save** applies from the next race. **Defaults** puts everything back.

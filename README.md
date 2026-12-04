@@ -20,15 +20,17 @@ Enzo는 게임의 UDP 텔레메트리를 읽고, 실제 F1 레이스 엔지니�
 - Windows 10/11 64비트
 - F1 25 (PC)
 - **본인의 Gemini API 키**: [Google AI Studio](https://aistudio.google.com/apikey)에서 직접 만듭니다. 만드는 방법은 [영상 가이드](https://www.youtube.com/watch?v=JdKcFCLotZY)(Google Cloud, 영어)를 보세요. 사용량과 요금은 본인 계정 기준입니다.
+  - **무료 키로 충분합니다.** 구글 계정만 있으면 되고 결제 수단은 필요 없습니다. 개발자도 무료 키로 씁니다. 무료 등급에서는 Google이 보낸 내용을 서비스 개선에 쓸 수 있습니다.
 - 마이크(Enzo에게 말을 걸 때)
 
 ## 설치와 실행
 1. [Releases](../../releases/latest)에서 `Enzo-v<버전>-win64.zip`을 받아 원하는 곳에 압축을 풉니다.
 2. `Enzo.exe`를 실행합니다. 콘솔 창이 뜨고 브라우저에 컨트롤 룸(http://127.0.0.1:8765)이 열립니다.
    - "Windows의 PC 보호" 창이 뜨면 **추가 정보 → 실행**을 누르세요(서명되지 않은 프로그램이라 나오는 경고입니다).
-3. 처음 실행할 때 콘솔 창에서 Gemini API 키를 묻습니다. 붙여 넣으면 이 PC에만 저장됩니다.
+3. 처음 실행할 때 콘솔 창에서 Gemini API 키를 묻습니다. 마우스 오른쪽 버튼을 한 번 눌러 붙여 넣고 Enter를 누르세요. 화면에 아무것도 나오지 않는 게 정상입니다. 키는 이 PC에만 저장됩니다.
 4. 게임의 텔레메트리 설정: UDP On, 포트 20777, 형식 2025/2026(시즌에 따라). UDP Action 1에 원하는 버튼을 할당하면 그 버튼으로 무전을 엽니다.
-5. 종료: 콘솔 창을 닫거나 Ctrl+C.
+5. 그리드에서 **Start Race**를 누르기 전이면 게임 어디서든(메인 메뉴, 커리어 화면, 차고) Enzo를 켜고 ▶를 누르면 됩니다.
+6. 종료: 콘솔 창을 닫거나 Ctrl+C.
 
 게임 설정 화면과 각 탭의 사용법은 [사용 설명서](GUIDE.md)에 그림과 함께 있습니다.
 
@@ -36,12 +38,6 @@ Enzo는 게임의 UDP 텔레메트리를 읽고, 실제 F1 레이스 엔지니�
 - 설정, API 키, 녹화, 레이스 기록은 `%LOCALAPPDATA%\Enzo`에 저장됩니다.
 - **업데이트:** 새 zip을 받아 프로그램 폴더만 바꾸면 됩니다. 내 파일은 그대로 남습니다.
 - **삭제:** 프로그램 폴더와 `%LOCALAPPDATA%\Enzo`를 지우면 끝입니다.
-
-## F1 서체 (선택)
-컨트롤 룸은 기본으로 Windows의 Bahnschrift 서체로 보입니다. F1 중계 화면과 같은 서체로 보고 싶다면 직접 받아 넣을 수 있습니다. 서체는 Enzo에 들어 있지 않으며, 권리는 소유자에게 있습니다.
-1. [이 페이지](https://imjustcreative.com/download-f1-fonts-formula-1-fonts/2025/05/16)에서 F1 Regular, F1 Torque, F1 Turbo를 받습니다.
-2. 컨트롤 룸의 **설정** 탭에서 **서체 폴더 열기**를 누르면 서체 폴더(`%LOCALAPPDATA%\Enzo\fonts`)가 열립니다. 서체 파일 3개(.otf 또는 .ttf)를 그 폴더에 넣습니다. 파일 이름은 받은 그대로 두면 됩니다.
-3. 브라우저에서 컨트롤 룸을 새로 고칩니다. 설정 탭에 "F1 서체 사용 중"이라고 나오면 적용된 것입니다.
 
 ## 문제 신고
 [Issues](../../issues)에 남겨 주세요. Enzo 버전, 게임 버전, 텔레메트리 형식, 무슨 일이 있었는지를 적어 주시면 됩니다.
@@ -71,15 +67,17 @@ Enzo reads the game's UDP telemetry and talks to you on the radio like a real F1
 - Windows 10/11, 64-bit
 - F1 25 (PC)
 - **Your own Gemini API key** from [Google AI Studio](https://aistudio.google.com/apikey); see [this video guide](https://www.youtube.com/watch?v=JdKcFCLotZY) (Google Cloud) for how. Usage and any charges are on your own account.
+  - **A free key is enough:** just a Google account, no payment method. The developer uses a free key too. On the free tier, Google may use what is sent to improve its services.
 - A microphone, to talk to Enzo
 
 ## Install and run
 1. Download `Enzo-v<version>-win64.zip` from [Releases](../../releases/latest) and unzip it anywhere.
 2. Run `Enzo.exe`. A console window opens and the control room opens in your browser (http://127.0.0.1:8765).
    - If Windows shows "Windows protected your PC", choose **More info → Run anyway** (the program is not code-signed).
-3. On the first start Enzo asks for your Gemini API key in the console. It is kept only on this PC.
+3. On the first start Enzo asks for your Gemini API key in the console. Right-click once to paste it and press Enter; nothing shows when you paste, and that is normal. The key is kept only on this PC.
 4. In the game's telemetry settings: UDP On, port 20777, format 2025/2026 (by season). Assign a button to UDP Action 1 to open the radio.
-5. To quit, close the console window or press Ctrl+C.
+5. Start Enzo and press ▶ any time before you press **Start Race** on the grid, wherever you are in the game (main menu, career screen, garage).
+6. To quit, close the console window or press Ctrl+C.
 
 The game's settings screens and every tab are explained with pictures in the **[user guide](GUIDE.en.md)**.
 
@@ -87,12 +85,6 @@ The game's settings screens and every tab are explained with pictures in the **[
 - Settings, the API key, recordings and race notes are kept in `%LOCALAPPDATA%\Enzo`.
 - **Update:** download the new zip and replace only the program folder; your files stay.
 - **Uninstall:** delete the program folder and `%LOCALAPPDATA%\Enzo`.
-
-## F1 fonts (optional)
-The control room uses Windows' Bahnschrift font. To see it in the F1 broadcast type, add the fonts yourself; they are not part of Enzo, and their rights belong to their owners.
-1. Download F1 Regular, F1 Torque and F1 Turbo from [this page](https://imjustcreative.com/download-f1-fonts-formula-1-fonts/2025/05/16).
-2. In the control room's **Settings** tab, press **Open the fonts folder**: it opens `%LOCALAPPDATA%\Enzo\fonts`. Put the three font files (.otf or .ttf) there, keeping the names they came with.
-3. Reload the control room in your browser. The Settings tab says "Using the F1 fonts" once they are in.
 
 ## Reporting a problem
 Open an [issue](../../issues) with your Enzo version, game version, telemetry format and what happened.
