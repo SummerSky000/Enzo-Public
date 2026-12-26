@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-174 0 2412 400" width="2412" height="400">
+  <title>A.R.E.S.</title>
+  <defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="2358" y2="0"><stop offset="0.15" stop-color="#DE0604"/><stop offset="0.85" stop-color="#009CDE"/></linearGradient>
+    <g id="sk" fill="none" stroke-linejoin="round">
+      <path transform="translate(0 0)" d="M 18 470 L 196 52 L 244 52 L 422 470 M 104 262 L 336 262"/>
+      <path transform="translate(638 0)" d="M 52 470 L 52 52 L 245 52 A 104 104 0 0 1 245 260 L 52 260 M 215 260 L 390 470"/>
+      <path transform="translate(1236 0)" d="M 380 52 L 160 52 A 108 108 0 0 0 52 160 L 52 240 A 108 108 0 0 0 160 348 L 380 348 M 52 200 L 340 200"/>
+      <path transform="translate(1814 0)" d="M 400 52 L 126 52 A 74 74 0 0 0 126 200 L 270 200 A 74 74 0 0 1 270 348 L 0 348"/>
+    </g>
+    <mask id="ink" maskUnits="userSpaceOnUse" x="-1000" y="0" width="4358" height="400">
+      <use href="#sk" stroke="#fff" stroke-width="104" stroke-linecap="butt"/>
+      <use href="#sk" stroke="#000" stroke-width="17" stroke-linecap="square"/>
+    </mask>
+  </defs>
+  <g transform="skewX(-22)">
+    <rect x="-200" y="0" width="2758" height="400" fill="url(#g)" mask="url(#ink)"/>
+    <rect x="480" y="296" width="104" height="104" rx="8" fill="url(#g)"/><rect x="1078" y="296" width="104" height="104" rx="8" fill="url(#g)"/><rect x="1656" y="296" width="104" height="104" rx="8" fill="url(#g)"/><rect x="2254" y="296" width="104" height="104" rx="8" fill="url(#g)"/>
+  </g>
+</svg>
